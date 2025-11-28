@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi there ✌️, I am Zubiya
 
-<!--
-**zubiyaakouser-wq/zubiyaakouser-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst|Python|SQL|Machine learning Basics
 
-Here are some ideas to get you started:
+🦥About Me
+-Passionate to learn new things
+-Learning Python,SQL,Pandas,Numpy,Matplotlib etc..
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🦥Skills
+-Programming: Python,C/C++
+-Data Analytics:Pandas,Numpy
+-Visualization:Matplotlib
+-Databases:SQL
+-Machine Learning(Basics)
+
+🦥Contact
+-Linkedin:
+-Email:zubiyaakouser@gmail.com
